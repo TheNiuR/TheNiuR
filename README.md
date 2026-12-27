@@ -11,7 +11,7 @@ integrando bases de datos seguras, APIs en la nube, aplicaciones móviles Offlin
 - **Cloud & Herramientas:** Railway · Cloudflare Pages · Git/GitHub · Postman · Pandas
 
 #### Proyectos Destacados
-- **AgroStock (`BackApiApp`):** Sistema móvil Offline-First de inventario y trazabilidad ganadera (DIIO) con SQLite + FastAPI en Railway + PostgreSQL/Supabase (RLS y RBAC).
+- **AgroStock (`AgroStock-APP`):** Sistema móvil Offline-First de inventario y trazabilidad ganadera (DIIO) con SQLite + FastAPI en Railway + PostgreSQL/Supabase (RLS y RBAC).
 - **AirSense:** Telemetría ambiental en tiempo real con ESP8266 (DHT11 + MQ), Firebase Realtime Database y app nativa en Android (Kotlin).
 - **Plataforma Web LMS:** Desarrollo Front-End en React con consumo desacoplado de API REST y CI/CD en Cloudflare Pages.
 - **Sistema POS & Rentabilidad (`00_MATFYM25`):** Gestión de inventarios, mermas y dashboard financiero en Python + PostgreSQL (triggers y procedimientos almacenados).
